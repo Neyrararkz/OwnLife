@@ -1,0 +1,688 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ежедневник</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <header>
+        <h2>OwnLife</h2>
+        <div class="nav">
+            <a href="schedule.html">Расписание</a>
+            <a href="diary.html" style="font-weight:500;">Ежедневник</a>
+            <a href="productivity-1.html">Продуктивность</a>
+        </div>
+        <a href="profile.html"><img src="icons/profile.jpg" alt="profile"></a>
+    </header>
+    <main>
+        <aside>
+            <a href="diary.html">
+                <img src="icons/diary.png" alt="diary">
+                <h3 style="font-weight: 500;">Ежедневник</h3>
+            </a>
+            <a href="saved.html">
+                <img src="icons/saved.png" alt="saved">
+                <h3>Сохраненные</h3>
+            </a>
+        </aside>
+        <div class="diary-main">
+            <div class="hr"></div>
+            <div class="plan">
+                <div class="plan-card">
+                    <div class="plan-card-top">
+                        <div class="plan-card-top-title">
+                            <button class="add-btn"><img src="icons/plus.png" alt="plus"></button>
+                            <h3>пн - 12.01</h3>
+                            <button class="allcheck-btn"><img src="icons/all_check.png" alt="check"></button>
+                        </div>
+                        <div class="hr"></div>
+                        <div class="plan-card-top-content">
+                            <div class="plan-card-top-content-string">
+                                <h4 class="task-time">09:00 - 10:20</h4>
+                                <h4 class="task-title">JavaScript</h4>
+                                <div class="plan-card-top-content-string-btns">
+                                    <button class="check-btn"><img src="icons/check.png" alt="check" style="width: 21px; height: 21px;"></button>
+                                    <button class="edit-btn"><img src="icons/pen.png" alt="pen"></button>
+                                    <button class="delete-btn"><img src="icons/bin.png" alt="bin" style="width: 16px; height: 16px;"></button>
+                                </div>
+                            </div>
+                            <div class="hr"></div>
+                            <div class="plan-card-top-content-string">
+                                <h4 class="task-time">10:20 - 11:50</h4>
+                                <h4 class="task-title">JavaScript</h4>
+                                <div class="plan-card-top-content-string-btns">
+                                    <button class="check-btn"><img src="icons/check.png" alt="check" style="width: 21px; height: 21px;"></button>
+                                    <button class="edit-btn"><img src="icons/pen.png" alt="pen"></button>
+                                    <button class="delete-btn"><img src="icons/bin.png" alt="bin" style="width: 16px; height: 16px;"></button>
+                                </div>
+                            </div>
+                            <div class="hr"></div>
+                            <div class="plan-card-top-content-string">
+                                <h4 class="task-time">12:20 - 13:40</h4>
+                                <h4 class="task-title">Figma</h4>
+                                <div class="plan-card-top-content-string-btns">
+                                    <button class="check-btn"><img src="icons/check.png" alt="check" style="width: 21px; height: 21px;"></button>
+                                    <button class="edit-btn"><img src="icons/pen.png" alt="pen"></button>
+                                    <button class="delete-btn"><img src="icons/bin.png" alt="bin" style="width: 16px; height: 16px;"></button>
+                                </div>
+                            </div>
+                            <div class="hr"></div>
+                        </div>
+                    </div>
+                </div> 
+                <div class="plan-card">
+                    <div class="plan-card-top">
+                        <div class="plan-card-top-title">
+                            <button class="add-btn"><img src="icons/plus.png" alt="plus"></button>
+                            <h3>вт - 13.01</h3>
+                            <button class="allcheck-btn"><img src="icons/all_check.png" alt="check"></button>
+                        </div>
+                        <div class="hr"></div>
+                        <div class="plan-card-top-content">
+                            <div class="plan-card-top-content-string">
+                                <h4 class="task-time">09:00 - 10:20</h4>
+                                <h4 class="task-title">JavaScript</h4>
+                                <div class="plan-card-top-content-string-btns">
+                                    <button class="check-btn"><img src="icons/check.png" alt="check" style="width: 21px; height: 21px;"></button>
+                                    <button class="edit-btn"><img src="icons/pen.png" alt="pen"></button>
+                                    <button class="delete-btn"><img src="icons/bin.png" alt="bin" style="width: 16px; height: 16px;"></button>
+                                </div>
+                            </div>
+                            <div class="hr"></div>
+                            <div class="plan-card-top-content-string">
+                                <h4 class="task-time">10:20 - 11:50</h4>
+                                <h4 class="task-title">JavaScript</h4>
+                                <div class="plan-card-top-content-string-btns">
+                                    <button class="check-btn"><img src="icons/check.png" alt="check" style="width: 21px; height: 21px;"></button>
+                                    <button class="edit-btn"><img src="icons/pen.png" alt="pen"></button>
+                                    <button class="delete-btn"><img src="icons/bin.png" alt="bin" style="width: 16px; height: 16px;"></button>
+                                </div>
+                            </div>
+                            <div class="hr"></div>
+                            <div class="plan-card-top-content-string">
+                                <h4 class="task-time">12:20 - 13:40</h4>
+                                <h4 class="task-title">Figma</h4>
+                                <div class="plan-card-top-content-string-btns">
+                                    <button class="check-btn"><img src="icons/check.png" alt="check" style="width: 21px; height: 21px;"></button>
+                                    <button class="edit-btn"><img src="icons/pen.png" alt="pen"></button>
+                                    <button class="delete-btn"><img src="icons/bin.png" alt="bin" style="width: 16px; height: 16px;"></button>
+                                </div>
+                            </div>
+                            <div class="hr"></div>
+                        </div>
+                    </div>
+                </div> 
+                <div class="plan-card">
+                    <div class="plan-card-top">
+                        <div class="plan-card-top-title">
+                            <button class="add-btn"><img src="icons/plus.png" alt="plus"></button>
+                            <h3>ср - 14.01</h3>
+                            <button class="allcheck-btn"><img src="icons/all_check.png" alt="check"></button>
+                        </div>
+                        <div class="hr"></div>
+                        <div class="plan-card-top-content">
+                            <div class="plan-card-top-content-string">
+                                <h4 class="task-time">09:00 - 10:20</h4>
+                                <h4 class="task-title">JavaScript</h4>
+                                <div class="plan-card-top-content-string-btns">
+                                    <button class="check-btn"><img src="icons/check.png" alt="check" style="width: 21px; height: 21px;"></button>
+                                    <button class="edit-btn"><img src="icons/pen.png" alt="pen"></button>
+                                    <button class="delete-btn"><img src="icons/bin.png" alt="bin" style="width: 16px; height: 16px;"></button>
+                                </div>
+                            </div>
+                            <div class="hr"></div>
+                            <div class="plan-card-top-content-string">
+                                <h4 class="task-time">10:20 - 11:50</h4>
+                                <h4 class="task-title">JavaScript</h4>
+                                <div class="plan-card-top-content-string-btns">
+                                    <button class="check-btn"><img src="icons/check.png" alt="check" style="width: 21px; height: 21px;"></button>
+                                    <button class="edit-btn"><img src="icons/pen.png" alt="pen"></button>
+                                    <button class="delete-btn"><img src="icons/bin.png" alt="bin" style="width: 16px; height: 16px;"></button>
+                                </div>
+                            </div>
+                            <div class="hr"></div>
+                            <div class="plan-card-top-content-string">
+                                <h4 class="task-time">12:20 - 13:40</h4>
+                                <h4 class="task-title">Figma</h4>
+                                <div class="plan-card-top-content-string-btns">
+                                    <button class="check-btn"><img src="icons/check.png" alt="check" style="width: 21px; height: 21px;"></button>
+                                    <button class="edit-btn"><img src="icons/pen.png" alt="pen"></button>
+                                    <button class="delete-btn"><img src="icons/bin.png" alt="bin" style="width: 16px; height: 16px;"></button>
+                                </div>
+                            </div>
+                            <div class="hr"></div>
+                        </div>
+                    </div>
+                </div> 
+                <div class="plan-card">
+                    <div class="plan-card-top">
+                        <div class="plan-card-top-title">
+                            <button class="add-btn"><img src="icons/plus.png" alt="plus"></button>
+                            <h3>чт - 15.01</h3>
+                            <button class="allcheck-btn"><img src="icons/all_check.png" alt="check"></button>
+                        </div>
+                        <div class="hr"></div>
+                        <div class="plan-card-top-content">
+                            <div class="plan-card-top-content-string">
+                                <h4 class="task-time">09:00 - 10:20</h4>
+                                <h4 class="task-title">JavaScript</h4>
+                                <div class="plan-card-top-content-string-btns">
+                                    <button class="check-btn"><img src="icons/check.png" alt="check" style="width: 21px; height: 21px;"></button>
+                                    <button class="edit-btn"><img src="icons/pen.png" alt="pen"></button>
+                                    <button class="delete-btn"><img src="icons/bin.png" alt="bin" style="width: 16px; height: 16px;"></button>
+                                </div>
+                            </div>
+                            <div class="hr"></div>
+                            <div class="plan-card-top-content-string">
+                                <h4 class="task-time">10:20 - 11:50</h4>
+                                <h4 class="task-title">JavaScript</h4>
+                                <div class="plan-card-top-content-string-btns">
+                                    <button class="check-btn"><img src="icons/check.png" alt="check" style="width: 21px; height: 21px;"></button>
+                                    <button class="edit-btn"><img src="icons/pen.png" alt="pen"></button>
+                                    <button class="delete-btn"><img src="icons/bin.png" alt="bin" style="width: 16px; height: 16px;"></button>
+                                </div>
+                            </div>
+                            <div class="hr"></div>
+                            <div class="plan-card-top-content-string">
+                                <h4 class="task-time">12:20 - 13:40</h4>
+                                <h4 class="task-title">Figma</h4>
+                                <div class="plan-card-top-content-string-btns">
+                                    <button class="check-btn"><img src="icons/check.png" alt="check" style="width: 21px; height: 21px;"></button>
+                                    <button class="edit-btn"><img src="icons/pen.png" alt="pen"></button>
+                                    <button class="delete-btn"><img src="icons/bin.png" alt="bin" style="width: 16px; height: 16px;"></button>
+                                </div>
+                            </div>
+                            <div class="hr"></div>
+                        </div>
+                    </div>
+                </div> 
+                <div class="plan-card">
+                    <div class="plan-card-top">
+                        <div class="plan-card-top-title">
+                            <button class="add-btn"><img src="icons/plus.png" alt="plus"></button>
+                            <h3>пт - 16.01</h3>
+                            <button class="allcheck-btn"><img src="icons/all_check.png" alt="check"></button>
+                        </div>
+                        <div class="hr"></div>
+                        <div class="plan-card-top-content">
+                            <div class="plan-card-top-content-string">
+                                <h4 class="task-time">09:00 - 10:20</h4>
+                                <h4 class="task-title">JavaScript</h4>
+                                <div class="plan-card-top-content-string-btns">
+                                    <button class="check-btn"><img src="icons/check.png" alt="check" style="width: 21px; height: 21px;"></button>
+                                    <button class="edit-btn"><img src="icons/pen.png" alt="pen"></button>
+                                    <button class="delete-btn"><img src="icons/bin.png" alt="bin" style="width: 16px; height: 16px;"></button>
+                                </div>
+                            </div>
+                            <div class="hr"></div>
+                            <div class="plan-card-top-content-string">
+                                <h4 class="task-time">10:20 - 11:50</h4>
+                                <h4 class="task-title">JavaScript</h4>
+                                <div class="plan-card-top-content-string-btns">
+                                    <button class="check-btn"><img src="icons/check.png" alt="check" style="width: 21px; height: 21px;"></button>
+                                    <button class="edit-btn"><img src="icons/pen.png" alt="pen"></button>
+                                    <button class="delete-btn"><img src="icons/bin.png" alt="bin" style="width: 16px; height: 16px;"></button>
+                                </div>
+                            </div>
+                            <div class="hr"></div>
+                            <div class="plan-card-top-content-string">
+                                <h4 class="task-time">12:20 - 13:40</h4>
+                                <h4 class="task-title">Figma</h4>
+                                <div class="plan-card-top-content-string-btns">
+                                    <button class="check-btn"><img src="icons/check.png" alt="check" style="width: 21px; height: 21px;"></button>
+                                    <button class="edit-btn"><img src="icons/pen.png" alt="pen"></button>
+                                    <button class="delete-btn"><img src="icons/bin.png" alt="bin" style="width: 16px; height: 16px;"></button>
+                                </div>
+                            </div>
+                            <div class="hr"></div>
+                        </div>
+                    </div>
+                </div> 
+                <div class="plan-card">
+                    <div class="plan-card-top">
+                        <div class="plan-card-top-title">
+                            <button class="add-btn"><img src="icons/plus.png" alt="plus"></button>
+                            <h3>сб - 17.01</h3>
+                            <button class="allcheck-btn"><img src="icons/all_check.png" alt="check"></button>
+                        </div>
+                        <div class="hr"></div>
+                        <div class="plan-card-top-content">
+                            <div class="plan-card-top-content-string">
+                                <h4 class="task-time">09:00 - 10:20</h4>
+                                <h4 class="task-title">JavaScript</h4>
+                                <div class="plan-card-top-content-string-btns">
+                                    <button class="check-btn"><img src="icons/check.png" alt="check" style="width: 21px; height: 21px;"></button>
+                                    <button class="edit-btn"><img src="icons/pen.png" alt="pen"></button>
+                                    <button class="delete-btn"><img src="icons/bin.png" alt="bin" style="width: 16px; height: 16px;"></button>
+                                </div>
+                            </div>
+                            <div class="hr"></div>
+                            <div class="plan-card-top-content-string">
+                                <h4 class="task-time">10:20 - 11:50</h4>
+                                <h4 class="task-title">JavaScript</h4>
+                                <div class="plan-card-top-content-string-btns">
+                                    <button class="check-btn"><img src="icons/check.png" alt="check" style="width: 21px; height: 21px;"></button>
+                                    <button class="edit-btn"><img src="icons/pen.png" alt="pen"></button>
+                                    <button class="delete-btn"><img src="icons/bin.png" alt="bin" style="width: 16px; height: 16px;"></button>
+                                </div>
+                            </div>
+                            <div class="hr"></div>
+                            <div class="plan-card-top-content-string">
+                                <h4 class="task-time">12:20 - 13:40</h4>
+                                <h4 class="task-title">Figma</h4>
+                                <div class="plan-card-top-content-string-btns">
+                                    <button class="check-btn"><img src="icons/check.png" alt="check" style="width: 21px; height: 21px;"></button>
+                                    <button class="edit-btn"><img src="icons/pen.png" alt="pen"></button>
+                                    <button class="delete-btn"><img src="icons/bin.png" alt="bin" style="width: 16px; height: 16px;"></button>
+                                </div>
+                            </div>
+                            <div class="hr"></div>
+                        </div>
+                    </div>
+                </div> 
+                <div class="plan-card">
+                    <div class="plan-card-top">
+                        <div class="plan-card-top-title">
+                            <button class="add-btn"><img src="icons/plus.png" alt="plus"></button>
+                            <h3>вс - 18.01</h3>
+                            <button class="allcheck-btn"><img src="icons/all_check.png" alt="check"></button>
+                        </div>
+                        <div class="hr"></div>
+                        <div class="plan-card-top-content">
+                            <div class="plan-card-top-content-string">
+                                <h4 class="task-time">09:00 - 10:20</h4>
+                                <h4 class="task-title">JavaScript</h4>
+                                <div class="plan-card-top-content-string-btns">
+                                    <button class="check-btn"><img src="icons/check.png" alt="check" style="width: 21px; height: 21px;"></button>
+                                    <button class="edit-btn"><img src="icons/pen.png" alt="pen"></button>
+                                    <button class="delete-btn"><img src="icons/bin.png" alt="bin" style="width: 16px; height: 16px;"></button>
+                                </div>
+                            </div>
+                            <div class="hr"></div>
+                            <div class="plan-card-top-content-string">
+                                <h4 class="task-time">10:20 - 11:50</h4>
+                                <h4 class="task-title">JavaScript</h4>
+                                <div class="plan-card-top-content-string-btns">
+                                    <button class="check-btn"><img src="icons/check.png" alt="check" style="width: 21px; height: 21px;"></button>
+                                    <button class="edit-btn"><img src="icons/pen.png" alt="pen"></button>
+                                    <button class="delete-btn"><img src="icons/bin.png" alt="bin" style="width: 16px; height: 16px;"></button>
+                                </div>
+                            </div>
+                            <div class="hr"></div>
+                            <div class="plan-card-top-content-string">
+                                <h4 class="task-time">12:20 - 13:40</h4>
+                                <h4 class="task-title">Figma</h4>
+                                <div class="plan-card-top-content-string-btns">
+                                    <button class="check-btn"><img src="icons/check.png" alt="check" style="width: 21px; height: 21px;"></button>
+                                    <button class="edit-btn"><img src="icons/pen.png" alt="pen"></button>
+                                    <button class="delete-btn"><img src="icons/bin.png" alt="bin" style="width: 16px; height: 16px;"></button>
+                                </div>
+                            </div>
+                            <div class="hr"></div>
+                        </div>
+                    </div>
+                </div> 
+            </div>
+            <div class="hr"></div>
+            <div class="plan">
+                <div class="plan-card">
+                    <div class="plan-card-top">
+                        <div class="plan-card-top-title" data-date="12-01-2026">
+                            <h3>пн</h3>
+                            <h3>четыре дня назад</h3>
+                            <h3>12.01</h3>
+                        </div>
+                        <div class="hr"></div>
+                        <div class="plan-card-top-content">
+                            <div class="plan-card-top-content-string">
+                                <h4 class="task-time">09:00 - 10:20</h4>
+                                <h4 class="task-title">JavaScript</h4>
+                                <div class="plan-card-top-content-string-btns">
+                                    <button class="edit-btn"><img src="icons/pen.png" alt="pen"></button>
+                                    <button class="delete-btn"><img src="icons/bin.png" alt="bin" style="width: 16px; height: 16px;"></button>
+                                </div>
+                            </div>
+                            <div class="hr"></div>
+                            <div class="plan-card-top-content-string">
+                                <h4 class="task-time">10:20 - 11:50</h4>
+                                <h4 class="task-title">JavaScript</h4>
+                                <div class="plan-card-top-content-string-btns">
+                                    <button class="edit-btn"><img src="icons/pen.png" alt="pen"></button>
+                                    <button class="delete-btn"><img src="icons/bin.png" alt="bin" style="width: 16px; height: 16px;"></button>
+                                </div>
+                            </div>
+                            <div class="hr"></div>
+                            <div class="plan-card-top-content-string">
+                                <h4 class="task-time">12:20 - 13:40</h4>
+                                <h4 class="task-title">Figma</h4>
+                                <div class="plan-card-top-content-string-btns">
+                                    <button class="edit-btn"><img src="icons/pen.png" alt="pen"></button>
+                                    <button class="delete-btn"><img src="icons/bin.png" alt="bin" style="width: 16px; height: 16px;"></button>
+                                </div>
+                            </div>
+                            <div class="hr"></div>
+                        </div>
+                        <div class="plan-card-top-plus">
+                            <button class="add-btn-new"><img src="icons/plus_schedule.png" alt="plus"></button>
+                        </div>
+                    </div>
+                    <div class="plan-card-bottom">
+                        <div class="hr"></div>
+                        <div class="plan-card-bottom-rating">
+                            <button class="mood-btn"><img src="icons/emoji.png" alt="mood"></button>
+                            <textarea name="комментарий" id="" placeholder="добавить комментарий"></textarea>
+                            <button class="img-btn"><img src="icons/heart.png" alt="heart"></button>
+                        </div>
+                    </div>
+                </div>
+                <div class="plan-card">
+                    <div class="plan-card-top">
+                        <div class="plan-card-top-title" data-date="13-01-2026">
+                            <h3>вт</h3>
+                            <h3>три дня назад</h3>
+                            <h3>13.01</h3>
+                        </div>
+                        <div class="hr"></div>
+                        <div class="plan-card-top-content">
+                            <div class="plan-card-top-content-string">
+                                <h4 class="task-time">09:00 - 10:20</h4>
+                                <h4 class="task-title">JavaScript</h4>
+                                <div class="plan-card-top-content-string-btns">
+                                    <button class="edit-btn"><img src="icons/pen.png" alt="pen"></button>
+                                    <button class="delete-btn"><img src="icons/bin.png" alt="bin" style="width: 16px; height: 16px;"></button>
+                                </div>
+                            </div>
+                            <div class="hr"></div>
+                            <div class="plan-card-top-content-string">
+                                <h4 class="task-time">10:20 - 11:50</h4>
+                                <h4 class="task-title">JavaScript</h4>
+                                <div class="plan-card-top-content-string-btns">
+                                    <button class="edit-btn"><img src="icons/pen.png" alt="pen"></button>
+                                    <button class="delete-btn"><img src="icons/bin.png" alt="bin" style="width: 16px; height: 16px;"></button>
+                                </div>
+                            </div>
+                            <div class="hr"></div>
+                            <div class="plan-card-top-content-string">
+                                <h4 class="task-time">12:20 - 13:40</h4>
+                                <h4 class="task-title">Figma</h4>
+                                <div class="plan-card-top-content-string-btns">
+                                    <button class="edit-btn"><img src="icons/pen.png" alt="pen"></button>
+                                    <button class="delete-btn"><img src="icons/bin.png" alt="bin" style="width: 16px; height: 16px;"></button>
+                                </div>
+                            </div>
+                            <div class="hr"></div>
+                        </div>
+                        <div class="plan-card-top-plus">
+                            <button class="add-btn-new"><img src="icons/plus_schedule.png" alt="plus"></button>
+                        </div>
+                    </div>
+                    <div class="plan-card-bottom">
+                        <div class="hr"></div>
+                        <div class="plan-card-bottom-rating">
+                            <button class="mood-btn"><img src="icons/emoji.png" alt="mood"></button>
+                            <textarea name="комментарий" id="" placeholder="добавить комментарий"></textarea>
+                            <button class="img-btn"><img src="icons/heart.png" alt="heart"></button>
+                        </div>
+                    </div>
+                </div>
+                <div class="plan-card">
+                    <div class="plan-card-top">
+                        <div class="plan-card-top-title" data-date="14-01-2026">
+                            <h3>ср</h3>
+                            <h3>позавчера</h3>
+                            <h3>14.01</h3>
+                        </div>
+                        <div class="hr"></div>
+                        <div class="plan-card-top-content">
+                            <div class="plan-card-top-content-string">
+                                <h4 class="task-time">09:00 - 10:20</h4>
+                                <h4 class="task-title">JavaScript</h4>
+                                <div class="plan-card-top-content-string-btns">
+                                    <button class="edit-btn"><img src="icons/pen.png" alt="pen"></button>
+                                    <button class="delete-btn"><img src="icons/bin.png" alt="bin" style="width: 16px; height: 16px;"></button>
+                                </div>
+                            </div>
+                            <div class="hr"></div>
+                            <div class="plan-card-top-content-string">
+                                <h4 class="task-time">10:20 - 11:50</h4>
+                                <h4 class="task-title">JavaScript</h4>
+                                <div class="plan-card-top-content-string-btns">
+                                    <button class="edit-btn"><img src="icons/pen.png" alt="pen"></button>
+                                    <button class="delete-btn"><img src="icons/bin.png" alt="bin" style="width: 16px; height: 16px;"></button>
+                                </div>
+                            </div>
+                            <div class="hr"></div>
+                            <div class="plan-card-top-content-string">
+                                <h4 class="task-time">12:20 - 13:40</h4>
+                                <h4 class="task-title">Figma</h4>
+                                <div class="plan-card-top-content-string-btns">
+                                    <button class="edit-btn"><img src="icons/pen.png" alt="pen"></button>
+                                    <button class="delete-btn"><img src="icons/bin.png" alt="bin" style="width: 16px; height: 16px;"></button>
+                                </div>
+                            </div>
+                            <div class="hr"></div>
+                        </div>
+                        <div class="plan-card-top-plus">
+                            <button class="add-btn-new"><img src="icons/plus_schedule.png" alt="plus"></button>
+                        </div>
+                    </div>
+                    <div class="plan-card-bottom">
+                        <div class="hr"></div>
+                        <div class="plan-card-bottom-rating">
+                            <button class="mood-btn"><img src="icons/emoji.png" alt="mood"></button>
+                            <textarea name="комментарий" id="" placeholder="добавить комментарий"></textarea>
+                            <button class="img-btn"><img src="icons/heart.png" alt="heart"></button>
+                        </div>
+                    </div>
+                </div>
+                <div class="plan-card">
+                    <div class="plan-card-top">
+                        <div class="plan-card-top-title" data-date="15-01-2026">
+                            <h3>чт</h3>
+                            <h3>вчера</h3>
+                            <h3>15.01</h3>
+                        </div>
+                        <div class="hr"></div>
+                        <div class="plan-card-top-content">
+                            <div class="plan-card-top-content-string">
+                                <h4 class="task-time">09:00 - 10:20</h4>
+                                <h4 class="task-title">JavaScript</h4>
+                                <div class="plan-card-top-content-string-btns">
+                                    <button class="edit-btn"><img src="icons/pen.png" alt="pen"></button>
+                                    <button class="delete-btn"><img src="icons/bin.png" alt="bin" style="width: 16px; height: 16px;"></button>
+                                </div>
+                            </div>
+                            <div class="hr"></div>
+                            <div class="plan-card-top-content-string">
+                                <h4 class="task-time">10:20 - 11:50</h4>
+                                <h4 class="task-title">JavaScript</h4>
+                                <div class="plan-card-top-content-string-btns">
+                                    <button class="edit-btn"><img src="icons/pen.png" alt="pen"></button>
+                                    <button class="delete-btn"><img src="icons/bin.png" alt="bin" style="width: 16px; height: 16px;"></button>
+                                </div>
+                            </div>
+                            <div class="hr"></div>
+                            <div class="plan-card-top-content-string">
+                                <h4 class="task-time">12:20 - 13:40</h4>
+                                <h4 class="task-title">Figma</h4>
+                                <div class="plan-card-top-content-string-btns">
+                                    <button class="edit-btn"><img src="icons/pen.png" alt="pen"></button>
+                                    <button class="delete-btn"><img src="icons/bin.png" alt="bin" style="width: 16px; height: 16px;"></button>
+                                </div>
+                            </div>
+                            <div class="hr"></div>
+                        </div>
+                        <div class="plan-card-top-plus">
+                            <button class="add-btn-new"><img src="icons/plus_schedule.png" alt="plus"></button>
+                        </div>
+                    </div>
+                    <div class="plan-card-bottom">
+                        <div class="hr"></div>
+                        <div class="plan-card-bottom-rating">
+                            <button class="mood-btn"><img src="icons/emoji.png" alt="mood"></button>
+                            <textarea name="комментарий" id="" placeholder="добавить комментарий"></textarea>
+                            <button class="img-btn"><img src="icons/heart.png" alt="heart"></button>
+                        </div>
+                    </div>
+                </div>
+                <div class="plan-card">
+                    <div class="plan-card-top">
+                        <div class="plan-card-top-title" data-date="16-01-2026">
+                            <h3>пт</h3>
+                            <h3>сегодня</h3>
+                            <h3>16.01</h3>
+                        </div>
+                        <div class="hr"></div>
+                        <div class="plan-card-top-content">
+                            <div class="plan-card-top-content-string">
+                                <h4 class="task-time">09:00 - 10:20</h4>
+                                <h4 class="task-title">JavaScript</h4>
+                                <div class="plan-card-top-content-string-btns">
+                                    <button class="edit-btn"><img src="icons/pen.png" alt="pen"></button>
+                                    <button class="delete-btn"><img src="icons/bin.png" alt="bin" style="width: 16px; height: 16px;"></button>
+                                </div>
+                            </div>
+                            <div class="hr"></div>
+                            <div class="plan-card-top-content-string">
+                                <h4 class="task-time">10:20 - 11:50</h4>
+                                <h4 class="task-title">JavaScript</h4>
+                                <div class="plan-card-top-content-string-btns">
+                                    <button class="edit-btn"><img src="icons/pen.png" alt="pen"></button>
+                                    <button class="delete-btn"><img src="icons/bin.png" alt="bin" style="width: 16px; height: 16px;"></button>
+                                </div>
+                            </div>
+                            <div class="hr"></div>
+                            <div class="plan-card-top-content-string">
+                                <h4 class="task-time">12:20 - 13:40</h4>
+                                <h4 class="task-title">Figma</h4>
+                                <div class="plan-card-top-content-string-btns">
+                                    <button class="edit-btn"><img src="icons/pen.png" alt="pen"></button>
+                                    <button class="delete-btn"><img src="icons/bin.png" alt="bin" style="width: 16px; height: 16px;"></button>
+                                </div>
+                            </div>
+                            <div class="hr"></div>
+                        </div>
+                        <div class="plan-card-top-plus">
+                            <button class="add-btn-new"><img src="icons/plus_schedule.png" alt="plus"></button>
+                        </div>
+                    </div>
+                    <div class="plan-card-bottom">
+                        <div class="hr"></div>
+                        <div class="plan-card-bottom-rating">
+                            <button class="mood-btn"><img src="icons/emoji.png" alt="mood"></button>
+                            <textarea name="комментарий" id="" placeholder="добавить комментарий"></textarea>
+                            <button class="img-btn"><img src="icons/heart.png" alt="heart"></button>
+                        </div>
+                    </div>
+                </div>
+                <div class="plan-card">
+                    <div class="plan-card-top">
+                        <div class="plan-card-top-title" data-date="17-01-2026">
+                            <h3>сб</h3>
+                            <h3>завтра</h3>
+                            <h3>17.01</h3>
+                        </div>
+                        <div class="hr"></div>
+                        <div class="plan-card-top-content">
+                            <div class="plan-card-top-content-string">
+                                <h4 class="task-time">09:00 - 10:20</h4>
+                                <h4 class="task-title">JavaScript</h4>
+                                <div class="plan-card-top-content-string-btns">
+                                    <button class="edit-btn"><img src="icons/pen.png" alt="pen"></button>
+                                    <button class="delete-btn"><img src="icons/bin.png" alt="bin" style="width: 16px; height: 16px;"></button>
+                                </div>
+                            </div>
+                            <div class="hr"></div>
+                            <div class="plan-card-top-content-string">
+                                <h4 class="task-time">10:20 - 11:50</h4>
+                                <h4 class="task-title">JavaScript</h4>
+                                <div class="plan-card-top-content-string-btns">
+                                    <button class="edit-btn"><img src="icons/pen.png" alt="pen"></button>
+                                    <button class="delete-btn"><img src="icons/bin.png" alt="bin" style="width: 16px; height: 16px;"></button>
+                                </div>
+                            </div>
+                            <div class="hr"></div>
+                            <div class="plan-card-top-content-string">
+                                <h4 class="task-time">12:20 - 13:40</h4>
+                                <h4 class="task-title">Figma</h4>
+                                <div class="plan-card-top-content-string-btns">
+                                    <button class="edit-btn"><img src="icons/pen.png" alt="pen"></button>
+                                    <button class="delete-btn"><img src="icons/bin.png" alt="bin" style="width: 16px; height: 16px;"></button>
+                                </div>
+                            </div>
+                            <div class="hr"></div>
+                        </div>
+                        <div class="plan-card-top-plus">
+                            <button class="add-btn-new"><img src="icons/plus_schedule.png" alt="plus"></button>
+                        </div>
+                    </div>
+                    <div class="plan-card-bottom">
+                        <div class="hr"></div>
+                        <div class="plan-card-bottom-rating">
+                            <button class="mood-btn"><img src="icons/emoji.png" alt="mood"></button>
+                            <textarea name="комментарий" id="" placeholder="добавить комментарий"></textarea>
+                            <button class="img-btn"><img src="icons/heart.png" alt="heart"></button>
+                        </div>
+                    </div>
+                </div>
+                <div class="plan-card">
+                    <div class="plan-card-top">
+                        <div class="plan-card-top-title" data-date="18-01-2026">
+                            <h3>вс</h3>
+                            <h3>послезавтра</h3>
+                            <h3>18.01</h3>
+                        </div>
+                        <div class="hr"></div>
+                        <div class="plan-card-top-content">
+                            <div class="plan-card-top-content-string">
+                                <h4 class="task-time">09:00 - 10:20</h4>
+                                <h4 class="task-title">JavaScript</h4>
+                                <div class="plan-card-top-content-string-btns">
+                                    <button class="edit-btn"><img src="icons/pen.png" alt="pen"></button>
+                                    <button class="delete-btn"><img src="icons/bin.png" alt="bin" style="width: 16px; height: 16px;"></button>
+                                </div>
+                            </div>
+                            <div class="hr"></div>
+                            <div class="plan-card-top-content-string">
+                                <h4 class="task-time">10:20 - 11:50</h4>
+                                <h4 class="task-title">JavaScript</h4>
+                                <div class="plan-card-top-content-string-btns">
+                                    <button class="edit-btn"><img src="icons/pen.png" alt="pen"></button>
+                                    <button class="delete-btn"><img src="icons/bin.png" alt="bin" style="width: 16px; height: 16px;"></button>
+                                </div>
+                            </div>
+                            <div class="hr"></div>
+                            <div class="plan-card-top-content-string">
+                                <h4 class="task-time">12:20 - 13:40</h4>
+                                <h4 class="task-title">Figma</h4>
+                                <div class="plan-card-top-content-string-btns">
+                                    <button class="edit-btn"><img src="icons/pen.png" alt="pen"></button>
+                                    <button class="delete-btn"><img src="icons/bin.png" alt="bin" style="width: 16px; height: 16px;"></button>
+                                </div>
+                            </div>
+                            <div class="hr"></div>
+                        </div>
+                        <div class="plan-card-top-plus">
+                            <button class="add-btn-new"><img src="icons/plus_schedule.png" alt="plus"></button>
+                        </div>
+                    </div>
+                    <div class="plan-card-bottom">
+                        <div class="hr"></div>
+                        <div class="plan-card-bottom-rating">
+                            <button class="mood-btn"><img src="icons/emoji.png" alt="mood"></button>
+                            <textarea name="комментарий" id="" placeholder="добавить комментарий"></textarea>
+                            <button class="img-btn"><img src="icons/heart.png" alt="heart"></button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

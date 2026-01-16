@@ -1,0 +1,584 @@
+body{
+    display: flex;
+    flex-direction: column;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+}
+body::-webkit-scrollbar{
+    width: 12px;
+}
+body::-webkit-scrollbar-track{
+    background-color: #2F3153;
+}
+body::-webkit-scrollbar-thumb{
+    background-color: white;
+    border: 1px solid #2F3153;
+    border-radius: 100px;
+    cursor: pointer;
+}
+h1{
+    font-size: 36px;
+    font-weight: 100;
+}
+h3{
+    font-size: 16px;
+    font-weight: 400;
+    margin: 0;
+}
+h4{
+    font-size: 14px;
+    font-weight: 400;
+    margin: 0;
+}
+
+
+header{
+    display: flex;
+    height: 60px;
+    max-width: 100%;
+    justify-content: space-between;
+    padding: 0 60px;
+    align-items: center;
+    background-color: #2F3153;
+    color: white;
+}
+.nav{
+    display: flex;
+    justify-content: space-between;
+    width: 40%;
+}
+a{
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 400;
+    color: white;
+}
+header img{
+    width: 40px;
+    height: 40px;
+    border-radius: 100%;
+}
+
+.headline{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    padding: 20px 0;
+}
+main{
+    display: flex;
+    background-color: #F8F8F8;
+    justify-content: center;
+}
+aside{
+    width: 10%;
+    display: flex;
+    flex-direction: column;
+    padding: 100px 30px;
+    gap: 20px;
+    background-color: white;
+}
+aside a{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+aside img{
+    width: 20px;
+    height: 20px;
+}
+aside h3{
+    color: black;
+    font-weight: 400;
+}
+
+.task-time{
+    width: 240px;
+    display: flex;
+}
+.task-title{
+    width: 100%;
+    display: flex;
+}
+
+
+
+
+/* SCHEDULE */
+.schedule-main-container{
+    width: 75%;
+    display: flex;
+    flex-direction: column;
+    padding: 30px 0;
+}
+.selected-schedule{
+    display: flex;
+    gap: 20px;
+    width: 100%;
+    padding: 20px 0;
+    overflow-x: auto;
+}
+.selected-schedule::-webkit-scrollbar{
+    height: 16px;
+}
+.selected-schedule::-webkit-scrollbar-track{
+    background-color: #CCCCCC;
+    border: 1px solid #a0a0a0;
+    border-radius: 100px;
+}
+.selected-schedule::-webkit-scrollbar-thumb{
+    background-color: white;
+    border: 1px solid #CCCCCC;
+    border-radius: 100px;
+    cursor: pointer;
+}
+.schedule-card{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-width: 270px;
+    min-height: 360px;
+    background-color: white;
+    border-radius: 8px;
+    border: 1px solid #CCCCCC;
+}
+.schedule-card-title{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 10px;
+    gap: 10px;
+}
+.hr{
+    width: 100%;
+    height: 1px;
+    background-color: #CCCCCC;
+}
+.schedule-card-content{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 10px 20px;
+    height: 200px;
+}
+.schedule-card-content-string{
+    display: flex;
+    gap: 30px;
+}
+.schedule-card-bottom{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    padding-bottom: 10px;
+    gap: 10px;
+}
+.schedule-card-bottom-btns{
+    display: flex;
+    width: 100%;
+    justify-content: center;
+    gap: 10px;
+}
+.schedule-card-bottom-btns button{
+    display: flex;
+    align-items: center;
+    padding: 4px 8px;
+    gap: 4px;
+    background-color: white;
+    border-radius: 8px;
+    border: 1px solid #CCCCCC;
+    cursor: pointer;
+}
+.schedule-card-bottom-btns button:active{
+    border: 1px solid #a0a0a0;
+}
+.schedule-card-bottom-btns img{
+    width: 16px;
+    height: 16px;
+    opacity: 80%;
+}
+.scrollbar{
+    width: 700px;
+    height: 10px;
+    background-color: white;
+    border-radius: 100px;
+    border: 1px solid #CCCCCC;
+}
+
+.other-schedules{
+    display: flex;
+    flex-direction: column;
+    max-width: 100%;
+    padding: 40px 200px;
+    gap: 10px;
+}
+.accordion-header{
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+    align-items: center;
+    padding: 4px 30px;
+    border-radius: 24px;
+    border: 1px solid #CCCCCC;
+    background-color: white;
+    cursor: pointer;
+}
+.accordion-header-tittle{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+.accordion-header-tittle img{
+    width: 24px;
+    height: 24px;
+    transform: rotate(90deg);
+}
+.accordion-header-choice{
+    padding: 3px 20px;
+    border-radius: 12px;
+    border: 1px solid #CCCCCC;
+    cursor: pointer;
+}
+.accordion-header.active .accordion-arrow {
+    transform: rotate(180deg);
+}
+.accordion-content {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height;
+}
+.accordion-content.open {
+    max-height: 1000px;
+    transition: max-height;
+}
+#schedule-accordion{
+    transform: scale(0.7);
+    margin: -40px -30px;
+}
+.spathochu{
+    display: flex;
+    
+}
+
+
+
+
+
+/* DIARY */
+
+.diary-main{
+    display: flex;
+    width: 90%;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    padding: 60px 0;
+}
+.diary-main button{
+    cursor: pointer;
+}
+.diary-main img{
+    width: 30px;
+    height: 30px;
+    opacity: 80%;
+}
+.plan{
+    display: flex;
+    gap: 30px;
+    width: 95%;
+    padding: 20px 0;
+    overflow-x: auto;
+}
+.plan::-webkit-scrollbar{
+    height: 16px;
+}
+.plan::-webkit-scrollbar-track{
+    background-color: #CCCCCC;
+    border: 1px solid #a0a0a0;
+    border-radius: 100px;
+}
+.plan::-webkit-scrollbar-thumb{
+    background-color: white;
+    border: 1px solid #CCCCCC;
+    border-radius: 100px;
+    cursor: pointer;
+}
+.plan-card{
+    width: 360px;
+    height: 480px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    background-color: white;
+    border-radius: 24px;
+    border: 1px solid #CCCCCC;
+}
+.plan-card-top-title{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+}
+.plan-card-top-title button{
+    background-color: white;
+    border: none;
+    padding: 0;
+}
+.plan-card-top-title img{
+    opacity: 100%;
+}
+.plan-card-top-content{
+    display: flex;
+    flex-direction: column;
+    padding-top: 20px;
+    gap: 4px;
+}
+.plan-card-top-content-string{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 20px;
+}
+.plan-card-top-content-string-btns{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.plan-card button{
+    background-color: white;
+    border: none;
+    padding: 0;
+}
+.plan-card-top-content-string-btns img{
+    width: 12px;
+    height: 12px;
+    opacity: 70%;
+}
+.plan-card-top-plus{
+    padding: 10px 19px;
+}
+.plan-card-top-plus img{
+    width: 20px;
+    height: 20px;
+}
+.plan-card-bottom-rating{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 20px;
+    height: 60px;
+}
+.plan-card-bottom-rating img{
+    width: 26px;
+    height: 26px;
+}
+.plan-card-bottom-rating textarea{
+    text-align: center;
+    align-content: center;
+    border: none;
+    border-radius: 12px;
+    padding: 10px 30px;
+    resize: none;
+}
+.plan-card-bottom-rating textarea:focus{
+    outline: none;
+}
+
+
+
+
+
+/* SAVED */
+
+.saved-main{
+    width: 90%;
+    height: 859px;
+    background-color: #F8F8F8;
+}
+.saved-container{
+    display: flex;
+    flex-wrap: wrap;
+    padding: 20px 40px;
+    gap: 20px;
+}
+.saved-card{
+    width: 300px;
+    height: 400px;
+    opacity: 0.9;
+}
+.saved-card .img-btn{
+    cursor: pointer;
+}
+.empty-state{
+    margin: 0 100px;
+    color: #a0a0a0;
+    font-size: 20px;
+    font-weight: 100;
+}
+
+
+
+
+/* PRODUCTIVITY */
+
+.productivity-main{
+    width: 90%;
+    background-color: #F8F8F8;
+}
+.statistic{
+    display: flex;
+    align-items: center;
+    padding: 0 100px;
+    gap: 10px;
+}
+.statistic img{
+    width: 24px;
+    height: 24px;
+}
+.statistic button{
+    display: flex;
+    align-items: center;
+    background-color: white;
+    border: 1px solid #CCCCCC;
+    border-radius: 12px;
+    padding-left: 16px;
+    padding-right: 8px;
+    gap: 4px;
+}
+.graphics{
+    padding: 60px 80px;
+    display: flex;
+    align-items: center;
+    gap: 100px;
+}
+
+
+
+/* PROFILE */
+.profile-main{
+    width: 60%;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.profile-headline{
+    padding: 20px 0;
+}
+.profile-ava{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #F8F8F8;
+    padding: 30px 0;
+    gap: 10px;
+}
+.profile-ava-img{
+    width: 160px;
+    height: 160px;
+    border-radius: 100%;
+}
+.profile-ava button{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    border-radius: 12px;
+    border: 1px solid #F8F8F8;
+    background-color: #2F3153;
+    color: white;
+    cursor: pointer;
+    padding: 5px 12px;
+}
+.profile-ava button:hover{
+    gap: 6px;
+    border: 1px solid black;
+}
+.profile-ava button:active{
+    border: 1px solid #2F3153;
+    background-color: #a0a0a0;
+}
+.profile-ava-camera{
+    width: 18px;    
+}
+h5{
+    font-size: 16px;
+    font-weight: 400;
+    margin: 0;
+    opacity: 0.6;
+}
+.profile-info{
+    width: 70%;
+    display: flex;
+    flex-direction: column;
+    padding: 20px 0;
+    gap: 10px;
+}
+.profile-info input{
+    height: 40px;
+    padding: 0 12px;
+    border-radius: 12px;
+    border: 1px solid #CCCCCC;
+}
+.profile-info-string{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+.profile-info-string input{
+    width: 50px;
+    text-align: center;
+}
+.profile-info-string img{
+    width: 36px;
+    transform: rotate(180deg);
+    opacity: 0.6;
+    cursor: pointer;
+}
+.gender-select {
+    position: relative;
+}
+.gender-dropdown {
+    position: absolute;
+    top: 45px;
+    left: 82px;
+    transform: translateX(-50%);
+    width: 80px;
+
+    background-color: white;
+    border: 1px solid #CCCCCC;
+    border-radius: 12px;
+
+    display: none;
+    flex-direction: column;
+    overflow: hidden;
+    z-index: 10;
+}
+
+.gender-dropdown.open {
+    display: flex;
+}
+.gender-option {
+    padding: 10px;
+    text-align: center;
+    cursor: pointer;
+}
+.gender-option:hover {
+    background-color: #F0F0F0;
+}
+.profile-delete{
+    display: flex;
+    flex-direction: center;
+    color: brown;
+    padding: 40px 0;
+}
+.profile-delete h3{
+    cursor: pointer;
+}
+.profile-delete h3:hover{
+    opacity: 0.8;
+}
+.profile-delete h3:active{
+    color: black;
+    transform: scale(1.01);
+}

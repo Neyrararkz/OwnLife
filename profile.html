@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h2>OwnLife</h2>
+        <div class="nav">
+            <a href="schedule.html" style="font-weight:500;">Расписание</a>
+            <a href="diary.html">Ежедневник</a>
+            <a href="productivity-1.html">Продуктивность</a>
+        </div>
+        <a href="profile.html"><img src="icons/profile.jpg" alt="profile"></a>
+    </header>
+    
+    <main>
+        <div class="profile-main">
+            <div class="profile-headline">
+                <h1>Профиль</h1>
+            </div>
+
+            <div class="profile-ava">
+                <img src="icons/profile.jpg" alt="avatar" class="profile-ava-img">
+                <button>
+                    <img src="icons/camera.png" alt="camera" class="profile-ava-camera">
+                    <h3>изменить</h3>
+                </button>
+            </div>
+
+            <div class="profile-info">
+                <h5>Имя:</h5>
+                <input type="text" placeholder="Имя">
+                <h5>Фамилия:</h5>
+                <input type="text" placeholder="Фамилия">
+                <h5>Почта:</h5>
+                <input type="text" placeholder="email@gmail.com">
+                <div class="profile-info-string">
+                    <h5>Дата рождения:</h5>
+                    <input type="number" class="day" placeholder="ДД" min="1" max="31">
+                    <input type="number" class="month" placeholder="ММ" min="1" max="12">
+                    <input type="number" class="year" placeholder="ГГГГ" min="1900" max="2026">
+                </div>
+                <div class="profile-info-string gender-select">
+                    <h5>Пол:</h5>
+                    <input 
+                        type="text" 
+                        placeholder="М" 
+                        readonly 
+                        class="gender-input"
+                    >
+                    <img src="icons/arrow.png" alt="arrow" class="gender-arrow">
+                    <div class="gender-dropdown">
+                        <div class="gender-option">М</div>
+                        <div class="gender-option">Ж</div>
+                    </div>
+                </div>
+                <div class="profile-info-string">
+                    <h5>Первая регистрация:</h5>
+                    <h5>01.01.2026</h5>
+                </div>
+            </div>
+
+            <div class="profile-delete">
+                <h3>Удалить аккаунт</h3>
+            </div>
+
+        </div>
+    </main>
+
+    
+    
+    <script src="script.js"></script>
+</body>
+</html>
